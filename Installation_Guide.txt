@@ -1,0 +1,7 @@
+[ ENG ]
+Extract the zip folder and Place in your C: Drive
+Or
+Place in your C:/Program File
+
+[ TH ]
+แตกไฟล์แล้วนำไปวางไว้ในไดร์ฟ C: หรือ วางไว้ที่ C:/Program File
