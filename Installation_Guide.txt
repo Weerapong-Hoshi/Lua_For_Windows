@@ -1,7 +1,6 @@
 [ ENG ]
-Extract the zip folder and Place in your C: Drive
-Or
-Place in your C:/Program File
-
+Extract the zip folder and Place in your C: Drive Or Place in your C:/Program File
+And Go to Edit Environment Variable for your account Setting -> Press Path -> Choose Edit -> Press Add button and Place your Lua Language Folder path
 [ TH ]
 แตกไฟล์แล้วนำไปวางไว้ในไดร์ฟ C: หรือ วางไว้ที่ C:/Program File
+หลังจากนั้นไปตั้งค่า Edit Environment Variable for your account Setting -> เลือก Path -> เลือก เส้นทาง -> กดปุ่ม Add แล้ว วางตำแหน่งที่ติดตั้ง ภาษา Lua ที่คุณติดตั้งไว้ในเครื่อง 
